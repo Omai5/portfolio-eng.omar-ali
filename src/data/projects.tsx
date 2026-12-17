@@ -157,10 +157,78 @@ const projects: Project[] = [
           <h5 className="font-semibold mb-2">Key features</h5>
           <ul className="list-disc pl-5 space-y-1">
             <li>Hero section with an email sign-up call to action.</li>
-            <li>Sections for multi-device viewing, offline downloads, and kids profiles.</li>
+            <li>
+              Sections for multi-device viewing, offline downloads, and kids
+              profiles.
+            </li>
             <li>Interactive FAQ accordion.</li>
             <li>English / Arabic language toggle.</li>
             <li>Responsive layout for desktop, tablet, and mobile.</li>
+          </ul>
+        </div>
+      </div>
+    ),
+  },
+  {
+    id: "unikit",
+    category: "Student E-Commerce · Team Project",
+    title: "UniKit",
+    description:
+      "A store for university students: pick your university, faculty, and department to get the exact tools, books, and lab supplies your courses need.",
+    src: "/projects/unikit/cover.jpg",
+    live: "https://unikit-mci15.vercel.app/",
+    screenshots: ["hero.png", "faculties.png"],
+    skills: {
+      frontend: [
+        {
+          title: "HTML5",
+          bg: "#e34f26",
+          fg: "#ffffff",
+          icon: <Code2 size={22} />,
+        },
+        {
+          title: "CSS3",
+          bg: "#1572b6",
+          fg: "#ffffff",
+          icon: <Code2 size={22} />,
+        },
+        {
+          title: "Bootstrap",
+          bg: "#7952b3",
+          fg: "#ffffff",
+          icon: <Code2 size={22} />,
+        },
+        {
+          title: "JavaScript",
+          bg: "#f7df1e",
+          fg: "#111111",
+          icon: <Code2 size={22} />,
+        },
+      ],
+      backend: [],
+    },
+    content: (
+      <div className="space-y-4 text-neutral-700 dark:text-neutral-300">
+        <p>
+          UniKit is an e-commerce website for university students that I built
+          with my team. Students choose their university, faculty, and
+          department, and the site shows the exact tools, books, and lab
+          supplies on their course list.
+        </p>
+        <div>
+          <h5 className="font-semibold mb-2">Key features</h5>
+          <ul className="list-disc pl-5 space-y-1">
+            <li>
+              &quot;Your kit&quot; finder: university, faculty, and department
+              selectors that build a personalized kit.
+            </li>
+            <li>
+              Shop by faculty: Engineering, Pharmacy, Computer Science, Applied
+              Arts, Fine Arts, Law, and MIS.
+            </li>
+            <li>Add the whole kit to the cart in one click.</li>
+            <li>Product search, wishlist, cart, and orders pages.</li>
+            <li>Responsive layout built with Bootstrap.</li>
           </ul>
         </div>
       </div>
